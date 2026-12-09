@@ -23,6 +23,7 @@ El objetivo de mantener esta bóveda pública es construir un **cuaderno de trab
 ├── 📁 M02 - Gestión de bases de datos/
 │   
 ├── 📁 M04 - Lenguajes de marcas y sistemas de gestión/
+│   └── 📁 MIDTERM - Análisis de reservas hoteleras/
 ```
 
 ---
