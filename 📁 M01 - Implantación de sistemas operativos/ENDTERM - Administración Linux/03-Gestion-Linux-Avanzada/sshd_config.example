@@ -1,0 +1,5 @@
+# Opciones de referencia, no sustituir el fichero completo.
+# Comprobar Includes, Match y configuración efectiva antes de aplicar.
+PubkeyAuthentication yes
+PasswordAuthentication no
+KbdInteractiveAuthentication no

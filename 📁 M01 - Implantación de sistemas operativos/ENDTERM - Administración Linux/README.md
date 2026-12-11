@@ -108,4 +108,14 @@ El montaje persistente y la recuperación ante fallo no se probaron en esta prá
 
 ## 🔒 Publicación
 
-Resumen técnico del proyecto académico para portafolio. No se incluyen el PDF de entrega, los enunciados, los logs originales, las capturas, las claves ni credenciales. Los ejemplos son ilustrativos; no se publica el script Bash original.
+Versión pública del proyecto académico. No se incluyen el PDF, los enunciados, los logs originales, las capturas, las claves ni credenciales. El script Bash se ha reconstruido a partir de la memoria, con ajustes menores; los ejemplos de configuración se han adaptado para un laboratorio genérico. Esta versión no se ha ejecutado contra las máquinas originales.
+
+## 📂 Código y configuración
+
+| Apartado | Archivos |
+| --- | --- |
+| Análisis de logs | [Script Bash](01-Logs/script.sh) · [Uso](01-Logs/README.md) |
+| Gestión Linux | [Usuarios](02-Gestion-Linux/usuarios-permisos.md) · [Cron](02-Gestion-Linux/crontab.example) · [Rsyslog](02-Gestion-Linux/rsyslog.example.conf) · [TAR](02-Gestion-Linux/tar.md) |
+| Gestión avanzada | [Cuotas](03-Gestion-Linux-Avanzada/cuotas.md) · [RAID](03-Gestion-Linux-Avanzada/raid1.md) · [SSH](03-Gestion-Linux-Avanzada/ssh.md) · [Configuración SSH](03-Gestion-Linux-Avanzada/sshd_config.example) · [Enlaces](03-Gestion-Linux-Avanzada/enlaces.md) · [Procesos](03-Gestion-Linux-Avanzada/procesos.md) |
+
+Los procedimientos administrativos son guías manuales, no scripts de instalación automática. Ejecutarlos únicamente en máquinas virtuales de laboratorio, revisando los dispositivos y rutas reales.

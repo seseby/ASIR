@@ -1,0 +1,4 @@
+# Ejemplo de entradas para /etc/crontab (incluye usuario).
+# No instalar automáticamente: el reinicio interrumpe servicios.
+0 17 * * 1 root /usr/sbin/reboot
+0 0 * * * root /usr/bin/apt update
