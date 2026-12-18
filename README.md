@@ -1,112 +1,86 @@
-# 💻 ASIR — Portfolio Técnico y Laboratorios
+<h1 align="center">ASIR · Portfolio técnico</h1>
 
-🎓 Técnico Superior en Administración de Sistemas Informáticos en Red (en formación).
+<p align="center">Administración de Sistemas Informáticos en Red · La Salle FP Online</p>
 
-👤 **Autor:** [@seseby](https://github.com/seseby)  
-🎯 **Orientación profesional:** Administración de sistemas y ciberseguridad.
+<p align="center">
+  <img src="https://img.shields.io/badge/Linux-20232A?style=flat-square&logo=linux&logoColor=FCC624" alt="Linux">
+  <img src="https://img.shields.io/badge/Bash-293137?style=flat-square&logo=gnubash&logoColor=white" alt="Bash">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
+</p>
 
----
+<p align="center">
+  <a href="#proyectos-destacados">Proyectos</a> ·
+  <a href="#contenido-por-módulo">Módulos</a> ·
+  <a href="https://github.com/seseby/homelab-cybersecurity-portafolio">Homelab de ciberseguridad</a>
+</p>
 
-## 📌 Sobre este repositorio
+Soy [Ionut Sebastian Cristea](https://github.com/seseby), estudiante de ASIR con interés en la administración de sistemas y la ciberseguridad. Aquí documento los proyectos que desarrollo durante el ciclo, las decisiones técnicas que tomo y las pruebas que utilizo para comprobar los resultados.
 
-Este repositorio reúne mis proyectos, laboratorios prácticos y documentación técnica desarrollados durante mi formación en ASIR.
+## Proyectos destacados
 
-Mi objetivo es consolidar mis conocimientos mediante la experimentación, la resolución de problemas y la implementación de soluciones técnicas, construyendo progresivamente un portfolio que refleje mi evolución profesional.
+### Vulnera · Buscador de vulnerabilidades
 
-Este repositorio funciona también como mi bóveda de Obsidian, donde organizo mis apuntes, procedimientos y documentación de los laboratorios.
+Desarrollé una aplicación web para consultar la base europea de vulnerabilidades de ENISA. Permite buscar por CVE o palabra clave, filtrar por severidad y abrir la ficha oficial de cada registro. Los contadores resumen toda la búsqueda, incluso cuando los resultados ocupan varias páginas.
 
----
+**[Abrir Vulnera](https://vulnera-ble.vercel.app/)** · [Código fuente](https://github.com/seseby/Vulnera) · [Proyecto de M04](./%F0%9F%93%81%20M04%20-%20Lenguajes%20de%20marcas%20y%20sistemas%20de%20gesti%C3%B3n/ENDTERM%20-%20Vulnera)
 
-## 🚀 Proyectos destacados
+### Administración de sistemas Linux
 
-### 🗄️ SportHub Alliance — Pipeline ETL automatizado
+Configuré un cliente y un servidor Ubuntu en VMware. Automaticé el análisis de registros con Bash y cron, configuré el acceso SSH con claves y gestioné el almacenamiento con cuotas de usuario y un RAID 1.
 
-Implementación de un proceso automatizado de migración y sincronización de datos entre MariaDB y PostgreSQL.
+**[Ver el laboratorio de M01](./%F0%9F%93%81%20M01%20-%20Implantaci%C3%B3n%20de%20sistemas%20operativos/ENDTERM%20-%20Administraci%C3%B3n%20Linux)** · [Consultar la automatización de registros](./%F0%9F%93%81%20M01%20-%20Implantaci%C3%B3n%20de%20sistemas%20operativos/ENDTERM%20-%20Administraci%C3%B3n%20Linux/01-Logs)
 
-- 19 tablas y 240 registros en un entorno de laboratorio.
-- Procedimientos almacenados y SQL dinámico.
-- Automatización de exportaciones e importaciones.
-- Validación de datos e integridad referencial.
-- Tratamiento de errores mediante transacciones y rollback.
+### SportHub Alliance · Automatización ETL
 
-**Tecnologías:** MariaDB, PostgreSQL, SQL, CSV y Windows Task Scheduler.
+Automaticé la transferencia de datos de MariaDB a PostgreSQL mediante procedimientos almacenados, archivos CSV y tareas programadas. En el laboratorio comprobé que los recuentos coincidían en las **19 tablas**, con **240 registros** en cada motor.
 
-[📂 Ver proyecto](https://github.com/seseby/ASIR/tree/main/%F0%9F%93%81%20M02%20-%20Gesti%C3%B3n%20de%20bases%20de%20datos/ENDTERM%20-%20SportHub%20Alliance)
+**[Ver el proyecto de M02](./%F0%9F%93%81%20M02%20-%20Gesti%C3%B3n%20de%20bases%20de%20datos/ENDTERM%20-%20SportHub%20Alliance)** · [Consultar las pruebas de validación](./%F0%9F%93%81%20M02%20-%20Gesti%C3%B3n%20de%20bases%20de%20datos/ENDTERM%20-%20SportHub%20Alliance/Codigo_ETL/Validacion_datos.sql)
 
-### 📊 Análisis de reservas hoteleras
+### Análisis de reservas hoteleras
 
-Validación, transformación y visualización de datos estructurados mediante tecnologías de lenguajes de marcas y Business Intelligence.
+Validé un catálogo de 350 reservas con XSD y utilicé XPath para extraer indicadores. Con XSLT transformé las 316 reservas no canceladas en un CSV para analizar la demanda y los ingresos estimados en Tableau.
 
-- 350 reservas originales y 316 procesadas.
-- Validación de estructuras mediante XSD.
-- Extracción de información mediante XPath.
-- Transformación XML a CSV mediante XSLT.
-- Dashboard interactivo de ingresos estimados y demanda hotelera.
+**[Explorar el panel interactivo](https://public.tableau.com/app/profile/ionut.cristea3511/viz/Analisis_Ingresos_Demanda_Hotelera/Dashboard1)** · [Ver el proyecto de M04](./%F0%9F%93%81%20M04%20-%20Lenguajes%20de%20marcas%20y%20sistemas%20de%20gesti%C3%B3n/MIDTERM%20-%20An%C3%A1lisis%20de%20reservas%20hoteleras)
 
-**Tecnologías:** XML, XSD, XPath, XSLT, CSV y Tableau Public.
+## Contenido por módulo
 
-[📂 Ver proyecto](https://github.com/seseby/ASIR/tree/main/%F0%9F%93%81%20M04%20-%20Lenguajes%20de%20marcas%20y%20sistemas%20de%20gesti%C3%B3n/MIDTERM%20-%20An%C3%A1lisis%20de%20reservas%20hoteleras) | [📊 Dashboard interactivo](https://public.tableau.com/app/profile/ionut.cristea3511/viz/Analisis_Ingresos_Demanda_Hotelera/Dashboard1)
+| Módulo | Proyectos y apuntes |
+| --- | --- |
+| [M01 · Implantación de sistemas operativos](./%F0%9F%93%81%20M01%20-%20Implantaci%C3%B3n%20de%20sistemas%20operativos) | [Linux y redes](./%F0%9F%93%81%20M01%20-%20Implantaci%C3%B3n%20de%20sistemas%20operativos/MIDLAB) · [Administración de sistemas Linux](./%F0%9F%93%81%20M01%20-%20Implantaci%C3%B3n%20de%20sistemas%20operativos/ENDTERM%20-%20Administraci%C3%B3n%20Linux) |
+| [M02 · Gestión de bases de datos](./%F0%9F%93%81%20M02%20-%20Gesti%C3%B3n%20de%20bases%20de%20datos) | [SportHub Alliance](./%F0%9F%93%81%20M02%20-%20Gesti%C3%B3n%20de%20bases%20de%20datos/ENDTERM%20-%20SportHub%20Alliance) |
+| [M04 · Lenguajes de marcas y sistemas de gestión](./%F0%9F%93%81%20M04%20-%20Lenguajes%20de%20marcas%20y%20sistemas%20de%20gesti%C3%B3n) | [Reservas hoteleras](./%F0%9F%93%81%20M04%20-%20Lenguajes%20de%20marcas%20y%20sistemas%20de%20gesti%C3%B3n/MIDTERM%20-%20An%C3%A1lisis%20de%20reservas%20hoteleras) · [Vulnera](./%F0%9F%93%81%20M04%20-%20Lenguajes%20de%20marcas%20y%20sistemas%20de%20gesti%C3%B3n/ENDTERM%20-%20Vulnera) |
+| [Inteligencia artificial](./%F0%9F%93%81%20Inteligencia%20Artificial) | [Sesiones y metodología de aprendizaje](./%F0%9F%93%81%20Inteligencia%20Artificial/%F0%9F%93%81%2001%20-%20Sesiones) |
 
-### 🐧 Laboratorio de Linux y redes
+## Herramientas y metodología
 
-Laboratorio práctico de administración de sistemas Linux y configuración de redes, con documentación técnica y evidencias del proceso.
-
-**Áreas trabajadas:** Linux, direccionamiento IP, subnetting y routing.
-
-[📂 Ver laboratorio](https://github.com/seseby/ASIR/tree/main/%F0%9F%93%81%20M01%20-%20Implantaci%C3%B3n%20de%20sistemas%20operativos/MIDLAB)
-
----
-
-## 📂 Organización del repositorio
-
-| Módulo | Contenido |
-| :--- | :--- |
-| Inteligencia Artificial | Fundamentos de IA y metodología de aprendizaje |
-| M01 — Implantación de sistemas operativos | Administración de sistemas, redes y laboratorios |
-| M02 — Gestión de bases de datos | SQL, bases de datos y automatización ETL |
-| M04 — Lenguajes de marcas | XML, validación, transformación y análisis de datos |
-
----
-
-## 🛠️ Tecnologías y herramientas
+<details>
+<summary><strong>Tecnologías por área</strong></summary>
 
 | Área | Tecnologías |
-| :--- | :--- |
-| Sistemas operativos | Linux, Windows |
-| Automatización | SQL, Event Scheduler, Windows Task Scheduler |
-| Bases de datos | MariaDB, PostgreSQL |
-| Redes | TCP/IP, subnetting, routing |
-| Lenguajes de marcas | XML, XSD, XPath, XSLT |
-| Business Intelligence | Tableau Public |
-| Control de versiones | Git, GitHub |
-| Documentación técnica | Obsidian, Markdown, Visual Studio Code |
+| --- | --- |
+| Sistemas y redes | Ubuntu, Windows, VMware, TCP/IP, SSH, UFW |
+| Automatización | Bash, cron, MariaDB Event Scheduler, Programador de tareas de Windows |
+| Bases de datos | MariaDB, PostgreSQL, SQL, PL/pgSQL |
+| Desarrollo web | HTML5, CSS3, JavaScript, JSON, Vercel |
+| Transformación y análisis de datos | XML, XSD, XPath, XSLT, CSV, Tableau Public |
+| Documentación y control de versiones | Git, GitHub, Markdown, Obsidian, Visual Studio Code |
+
+</details>
+
+<details>
+<summary><strong>Cómo documento los laboratorios</strong></summary>
+
+Utilizo este repositorio como bóveda de Obsidian. En los apuntes de cada práctica registro el procedimiento, las incidencias y las comprobaciones realizadas. Con Git puedo seguir la evolución de cada solución.
+
+También utilizo la inteligencia artificial como apoyo para estudiar. Le pido que me plantee preguntas sobre las decisiones que tomo y contrasto las respuestas con las pruebas del laboratorio.
+
+</details>
+
+## Fuera del ciclo
+
+En mi **[homelab de ciberseguridad](https://github.com/seseby/homelab-cybersecurity-portafolio)** profundizo en la protección de servidores Linux, la monitorización de eventos y la detección de amenazas.
 
 ---
 
-## ⚙️ Metodología de trabajo
-
-- **Aprendizaje práctico:** desarrollo de proyectos y laboratorios para consolidar conocimientos técnicos.
-- **Prompts Activos:** utilización de la inteligencia artificial como tutor socrático para afianzar conceptos y resolver dudas, sin delegar la comprensión intelectual.
-- **Documentación técnica:** registro de procedimientos, resultados, incidencias y soluciones mediante Markdown y control de versiones con Git.
-- **Mejora continua:** revisión y evolución de las soluciones implementadas.
-
----
-
-## 📈 Objetivos profesionales
-
-- Consolidar mis conocimientos en administración de sistemas.
-- Profundizar en automatización e infraestructura IT.
-- Especializarme progresivamente en ciberseguridad.
-- Desarrollar proyectos técnicos reproducibles y documentados.
-
----
-
-## 🔐 Otros proyectos
-
-[Homelab de ciberseguridad](https://github.com/seseby/homelab-cybersecurity-portafolio) — Administración segura de servidores, hardening, monitorización y detección de amenazas.
-
----
-
-> 💡 *«Cuando las respuestas se vuelven baratas, el juicio se vuelve valioso».*
-
-📌 Repositorio en constante evolución durante mi formación en ASIR.
+> «Cuando las respuestas se vuelven baratas, el juicio se vuelve valioso».
